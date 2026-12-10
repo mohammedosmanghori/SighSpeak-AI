@@ -1,0 +1,6 @@
+{
+  "name": "SignSpeak AI",
+  "description": "Intelligent real-time AI sign language interpreter with MediaPipe hand tracking, TensorFlow.js classification, and English, Kannada, and Hindi speech translation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
