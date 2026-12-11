@@ -41,7 +41,6 @@ SignSpeak AI translates hand gestures from your webcam into natural sentences an
 | **Yes** | Firm upright closed fist | Yes | ಹೌದು | हाँ |
 | **No** | Index & middle pointed outward together | No | ಇಲ್ಲ | नहीं |
 | **Bad** | Thumbs Down | Bad | ಚೆನ್ನಾಗಿಲ್ಲ | बुरा |
-| **I Love You** | Thumb, index, and pinky extended | I love you | ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ | मैं तुमसे प्यार करता हूँ |
 | **Peace** | Index & middle raised in a V shape | Peace | ಶಾಂತಿ | शांति |
 | **Okay** | Thumb-index pinch ring, 3 fingers open | Okay | ಸರಿ | ठीक है |
 | **Help** *(2 hands)* | Thumbs-up fist resting on opposite open palm | Help | ಸಹಾಯ ಮಾಡಿ | मदद |
